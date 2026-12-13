@@ -1,3 +1,7 @@
+## 2026-12-13
+
+- **Shoes-on footer poll polish:** Shortened all randomized replies so every option stays cleanly on a single line on desktop (`styles.css`, `js/shoes.js`), and locked the poll to one guess per page load until refresh (cache-busted `?v=20261213b`).
+
 # Changelog
 
 What Pixel built and changed for jorgegato.com and resume.jorgegato.com.
